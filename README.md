@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Simple Notes App for TWS Community
 This is a simple notes app built with React and Django.
 
@@ -28,3 +29,7 @@ Install Nginx reverse proxy to make this application available
 
 `sudo apt-get update`
 `sudo apt install nginx`
+=======
+# Notes-app
+Notes app using Python Django
+>>>>>>> a59de2daa82b01ce77ba9478ec52498639989dc6
